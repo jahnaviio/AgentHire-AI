@@ -83,7 +83,47 @@ Most interview preparation tools are either static question lists or shallow cha
 
 ## Application Screens and Visual Preview
 
-> **Note on screenshots:** This repository does not currently contain committed image/screenshot files, and no extra asset files were added during this `README.md`-only update. Capture and add screenshots under a dedicated folder if desired in a future commit.
+All screenshots below are genuine captures of the running AgentHire AI interface:
+
+### 1. Landing Page (`/`)
+![AgentHire AI Landing Page](docs/screenshots/01-landing.png)
+*Plain-language introduction, 4-step workflow, and quick entry points to start practising or browse questions.*
+
+### 2. Home Dashboard (`/home`)
+![AgentHire AI Home Dashboard](docs/screenshots/02-home-dashboard.png)
+*Role-adapted dashboard showing profile summary, practice metrics, quick actions, and recent interview reports.*
+
+### 3. Question Bank & Practice (`/questions`)
+![AgentHire AI Question Bank](docs/screenshots/03-questions-bank.png)
+*Role-matched question bank with search/filters, saved and practised badges, teaching notes, sample answers, common mistakes, and likely follow-ups.*
+
+### 4. Floating AI Tutor & Help Assistant
+![AgentHire AI Tutor](docs/screenshots/04-ai-tutor.png)
+*Context-aware multi-turn Gemini tutor supporting Beginner, Intermediate, and Advanced depth with live Q&A directly inside the app.*
+
+### 5. Interview Configuration (`/prepare`)
+![AgentHire AI Prepare Interview](docs/screenshots/05-prepare-interview.png)
+*Setup screen for role, experience level, duration, interview type, difficulty, persona selection (Ira, Nick, or John & Maya panel), optional job description/resume, and coaching mode.*
+
+### 6. Device Check Lobby (`/interview`)
+![AgentHire AI Device Check](docs/screenshots/06-device-check.png)
+*Pre-interview check for camera framing feedback, microphone access, voice testing, and headphones toggle before starting.*
+
+### 7. Live Mock Interview (`/interview`)
+![AgentHire AI Live Interview](docs/screenshots/07-live-interview.png)
+*Immersive live session with the John & Maya panel asking a dynamically generated AI Engineer question, captions, transcript sidebar, and typed-answer fallback.*
+
+### 8. Interview Feedback Report (`/report/:id`)
+![AgentHire AI Feedback Report](docs/screenshots/08-report.png)
+*Structured report showing overall score, competency breakdown, strengths and gaps, objective camera/voice presentation observations with disclaimer, and expandable per-question evaluations.*
+
+### 9. Interview History (`/history`)
+![AgentHire AI Interview History](docs/screenshots/09-history.png)
+*Browser-local interview history listing saved reports with view/delete controls and score summary.*
+
+### 10. Settings & Privacy Controls (`/settings`)
+![AgentHire AI Settings and Privacy](docs/screenshots/10-settings.png)
+*Profile editing, speech recognition accent, camera/captions/headphones preferences, live AI status indicator, JSON data export, and full local data deletion.*
 
 All implemented routes in `src/App.tsx`:
 
